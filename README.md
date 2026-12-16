@@ -7,7 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Exploring+System+Design+%26+Concurrency;Learning+by+building+real-world+projects;Turning+complex+problems+into+solutions)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sarthakn1690-181717?style=for-the-badge&logo=github)](https://github.com/Sarthakn1690)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/sarthak-nichat-994298312)
 
 </div>
 
@@ -130,7 +130,7 @@ I'm always interested in connecting with developers, learning from engineering d
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sarthakn1690)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sarthak-nichat-994298312)
 
 </div>
 
