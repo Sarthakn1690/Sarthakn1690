@@ -57,38 +57,6 @@ I enjoy exploring how things work under the hood — from database operations an
 
 ---
 
-## 💻 Featured Projects
-
-### 1. DBVault — Database Backup & Recovery Utility
-
-A production-oriented Java command-line utility designed to simplify and improve database backup, verification and restoration workflows.
-
-**Key Features**
-- Multi-database support: MySQL, PostgreSQL and MongoDB.
-- Local and S3-compatible backup storage.
-- SHA-256 backup integrity verification.
-- Database restoration with namespace mapping.
-- Automated scheduling and retention management.
-- Docker-based environment and testing workflows.
-
-**Tech Stack:** Java 21 · Picocli · Maven · Docker · MySQL · PostgreSQL · MongoDB
-
-### 2. CI Intelligence — Continuous Integration Intelligence Platform
-
-A platform designed to analyze CI pipeline executions and provide actionable intelligence for improving software delivery workflows.
-
-**Key Focus Areas**
-- CI pipeline execution analysis.
-- Machine Learning-based failure classification.
-- Failure prioritization and actionable insights.
-- Spring Boot backend and REST APIs.
-- PostgreSQL-backed data persistence.
-- Modular architecture with future scalability in mind.
-
-**Tech Stack:** Java · Spring Boot · Python · FastAPI · PostgreSQL · Machine Learning
-
----
-
 ## 📚 Currently Learning
 
 - Advanced Java and Multithreading.
