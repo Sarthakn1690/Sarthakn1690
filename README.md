@@ -57,16 +57,6 @@ I enjoy exploring how things work under the hood — from database operations an
 
 ---
 
-## 📚 Currently Learning
-
-- Advanced Java and Multithreading.
-- Spring Boot and backend architecture.
-- System Design and scalable applications.
-- Data Structures & Algorithms.
-- Machine Learning and Deep Learning fundamentals.
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
