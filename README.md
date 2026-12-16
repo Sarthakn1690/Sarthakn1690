@@ -7,7 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Exploring+System+Design+%26+Concurrency;Learning+by+building+real-world+projects;Turning+complex+problems+into+solutions)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sarthakn1690-181717?style=for-the-badge&logo=github)](https://github.com/Sarthakn1690)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/sarthak-nichat-994298312)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sarthak-nichat/)
 
 </div>
 
@@ -125,16 +125,20 @@ A platform designed to analyze CI pipeline executions and provide actionable int
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from engineering discussions, and collaborating on meaningful projects.
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sarthakn1690)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sarthak-nichat-994298312)
+[![GitHub](https://img.shields.io/badge/GitHub-Sarthakn1690-181717?style=for-the-badge&logo=github)](https://github.com/Sarthakn1690)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sarthak-nichat/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sarthak_nichat/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sarthaknichat)
 
 </div>
 
 <div align="center">
+
+*Always learning. Always building. Always improving.*
+
+</div>
 
 ### ⭐ Thanks for visiting my profile!
 
